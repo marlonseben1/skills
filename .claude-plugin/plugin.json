@@ -1,0 +1,17 @@
+{
+  "name": "marlonseben-skills",
+  "version": "1.0.0",
+  "description": "Generic Claude Code skills for UX, code quality and more.",
+  "author": {
+    "name": "Marlon Seben",
+    "url": "https://github.com/marlonseben1"
+  },
+  "repository": "https://github.com/marlonseben1/skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "ux",
+    "code-quality",
+    "refactoring"
+  ]
+}

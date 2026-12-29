@@ -1,0 +1,16 @@
+{
+  "name": "marlonseben",
+  "owner": {
+    "name": "Marlon Seben",
+    "url": "https://github.com/marlonseben1"
+  },
+  "description": "Marlon Seben's generic Claude Code skills, as an installable plugin.",
+  "plugins": [
+    {
+      "name": "marlonseben-skills",
+      "source": "./",
+      "description": "Generic Claude Code skills for UX, code quality and more.",
+      "category": "productivity"
+    }
+  ]
+}
