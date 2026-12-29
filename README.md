@@ -7,6 +7,7 @@ A personal collection of reusable [Claude Code](https://claude.com/claude-code) 
 | Skill | What it does |
 |---|---|
 | [ux-psychology-laws](skills/ux-psychology-laws/) | Creates and reviews screens and flows applying laws of psychology to UX: Jakob, Fitts, Miller, Hick, Postel, Tesler, Peak-End, Aesthetic-Usability, Von Restorff and Doherty. |
+| [tidying](skills/tidying/) | Spots small structural cleanups during a task or code review and suggests keeping them separate from behavior changes. |
 
 Each skill lives in its own folder inside [`skills/`](skills/) and has a README explaining what it does.
 
