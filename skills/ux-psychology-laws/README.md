@@ -4,8 +4,8 @@ A skill that makes Claude **design and review screens and flows** based on laws 
 
 ## What it does
 
-- **When creating** a screen, flow, form or component: follows a step-by-step path through each law (understand the goal → start from conventions → reduce choices → absorb complexity → group → size targets → direct attention → tolerate input → respond quickly → design the peaks and the ending → polish the visuals) and justifies the less obvious decisions.
-- **When reviewing** an existing interface (code, screenshot, Figma): runs a per-law checklist and returns a report with the issue, the law violated, severity and a suggestion.
+- **When creating** a screen, flow, form or component: follows a step-by-step path through each law (understand the goal → start from conventions → reduce choices → absorb complexity → group → size targets → direct attention → tolerate input → respond quickly → design the peaks and the ending → polish the visuals) and explains the less obvious decisions in plain words, with the law's name only as a reference.
+- **When reviewing** an existing interface (code, screenshot, Figma): runs a per-law checklist and returns a report with the issue, why it matters to the user, severity and a suggestion.
 
 It activates automatically when the topic is UI/UX, screens, forms, navigation or usability, even if the laws aren't mentioned by name.
 

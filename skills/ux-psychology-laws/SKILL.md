@@ -28,6 +28,19 @@ All files are in `references/`. Read a law's file when you need to justify a dec
 - `references/biases.md`: confirmation bias, memory bias, recency effect, negativity bias and complexity bias (what each one is and how to respond to it)
 - `references/techniques.md`: card sorting, journey mapping and eye tracking (finding answers with real users), and progressive disclosure, optimistic UI, blur-up and intentional friction (applied directly to the interface)
 
+## Explaining decisions
+
+Don't assume the user knows the laws by heart. Whenever you justify a decision or point out an issue, in a proposal, a review or any other reply:
+
+- **Lead with the reason**, in plain words and tied to this screen: what the user gains or loses.
+- **The law's name is optional** and comes after the reason, in parentheses. Never use a bare law name as the justification.
+- **Keep it to one short sentence**, in the user's language, without a separate glossary.
+
+The test: the justification must still make sense with the law's name removed.
+
+- **Avoid:** "Confirm button right below the last field (Fitts)."
+- **Prefer:** "Confirm button right below the last field: the closer the target, the faster it is to reach (Fitts's Law)."
+
 ## Mode 1: creating a screen or flow
 
 Follow this order. Each step maps to a law, and the order matters: understand first, then reduce, then organize, then refine.
@@ -43,7 +56,7 @@ Follow this order. Each step maps to a law, and the order matters: understand fi
 9. **Respond quickly (Doherty).** Give feedback within 400 ms for every action. Design the loading states along with the screen, and use optimistic UI, blur-up or progress indicators when the work takes longer. Make sure important changes aren't so fast that they go unnoticed.
 10. **Design the peaks and the ending (Peak-End).** Identify the moment of greatest value and make it stand out. Mitigate likely negative peaks (errors, waits, bad surprises) with guidance and feedback. Give the flow a deliberate ending: confirm the result and show what comes next.
 11. **Polish the visuals (Aesthetic-Usability).** Once the flow works, refine alignment, hierarchy, spacing, typography and color using the project's design tokens, and take care of the first impression. Never trade contrast, legibility or clarity for looks.
-12. **Justify.** When presenting the proposal, briefly cite the law behind the less obvious decisions (e.g., "confirm button right below the last field, per Fitts's Law").
+12. **Explain the less obvious decisions.** When presenting the proposal, say why each one helps the user, following "Explaining decisions" above.
 
 ## Mode 2: reviewing an existing interface
 
@@ -57,9 +70,9 @@ When given a screen (code, screenshot, Figma, description):
 
 Group by severity and, for each issue, provide:
 
-| Issue | Law | Severity | Suggestion |
+| Issue | Why it matters | Severity | Suggestion |
 |---|---|---|---|
-| What's wrong and where (file/line or screen region) | Which law is violated | High / Medium / Low | Concrete change |
+| What's wrong and where (file/line or screen region) | The effect on the user, then the law in parentheses (see "Explaining decisions") | High / Medium / Low | Concrete change |
 
 High: blocks or seriously hinders the main task, or excludes users (accessibility). Medium: causes avoidable effort or errors. Low: polish.
 
